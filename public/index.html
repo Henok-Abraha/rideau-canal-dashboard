@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rideau Canal Monitoring</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Rideau Canal Skateway</h1>
+        <p>Real-Time Ice Monitoring System</p>
+        <p>Ottawa, Ontario, Canada</p>
+    </header>
+
+    <main>
+
+        <p class="notice">
+            Educational project  simulated sensor data.
+            Not official skating safety information.
+        </p>
+
+        <section class="system-panel">
+            <div>
+                <h2>Overall System Status</h2>
+                <span id="overall-status" class="badge unknown">
+                    Loading
+                </span>
+            </div>
+
+            <div>
+                <p id="connection-status" role="status">
+                    Connecting...
+                </p>
+                <p id="last-updated">Waiting for data</p>
+                <p>Auto-refresh: 30 seconds</p>
+            </div>
+        </section>
+
+        <h2>Monitoring Locations</h2>
+
+        <section id="sensor-cards" class="sensor-grid">
+            <p>Loading sensor readings...</p>
+        </section>
+
+        <h2>Historical Trends  Last Hour</h2>
+
+        <section class="chart-grid">
+
+            <div class="chart-panel">
+                <h3>Average Ice Thickness (cm)</h3>
+                <canvas id="iceChart"
+                    aria-label="Historical ice thickness chart"
+                    role="img"></canvas>
+            </div>
+
+            <div class="chart-panel">
+                <h3>Average Surface Temperature (C)</h3>
+                <canvas id="temperatureChart"
+                    aria-label="Historical surface temperature chart"
+                    role="img"></canvas>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CST8916  Remote Data and Real-time Applications</p>
+        <p>Henok Abraha | Algonquin College | 2026</p>
+    </footer>
+
+</body>
+</html>
