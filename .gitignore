@@ -5,3 +5,6 @@ node_modules/
 __pycache__/
 .venv/
 .DS_Store
+
+azure-logs/
+azure-logs.zip
